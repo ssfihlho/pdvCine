@@ -21,4 +21,9 @@ class SessaoModel extends Model
         'idioma',
         'status',
     ];
+
+    public function filme()
+{
+    return $this->belongsTo(FilmeModel::class, 'filme_id');
+}
 }

@@ -39,7 +39,7 @@
     </div>
     </dialog>
 
-    <a href="/consultar">
+    <a href="/filmes/consultar">
         <button>Voltar</button>
     </a>
 </x-layout>
