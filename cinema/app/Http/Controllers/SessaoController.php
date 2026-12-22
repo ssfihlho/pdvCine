@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\SessaoModel;
+use App\Models\FilmeModel;
+
 
 class SessaoController extends Controller
 {
@@ -29,7 +31,7 @@ class SessaoController extends Controller
         $sessoes->status         = $request->statusTexto ?? 'ativa';
         
         //Executar
-        $filmes->save();
+        $sessoes->save();
         return redirect()->route('sessoes.cadastrar');
     }//Fim do cadastrar
 

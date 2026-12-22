@@ -18,4 +18,13 @@
     <a href="{{ route('filmes.consultar') }}">
         <button type="button">Consultar Filmes</button>
     </a>
-</x-layout>
+
+    <h4>Sessões</h4>
+    <a href="{{ route('sessoes.cadastrar') }}">
+        <button type="button">Cadastrar Sessões</button>
+    </a><br><br>
+    <a href="{{ route('sessoes.consultar') }}">
+        <button type="button">Consultar Sessões</button>
+    </a>
+
+    </x-layout>
